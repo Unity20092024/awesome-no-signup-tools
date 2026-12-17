@@ -53,6 +53,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Privnote](https://privnote.com/) - Creates a self-destructing note that deletes itself after being read once, no signup required.
 - [TryCalculatingNow](https://trycalculatingnow.com/) - GPA, final grade, percentage, and compound-interest calculators with no signup.
 
+- [HoursSolved](https://hourssolved.com) - Free work hours and time card calculator with breaks, overtime, and estimated pay, no signup required.
+
 ## Privacy
 
 - [Bitwarden Password Generator](https://bitwarden.com/password-generator/) - Generates strong random passwords and passphrases, no signup, processed client-side in the browser.
